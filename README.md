@@ -1,6 +1,6 @@
-# Intelligent NLP-Based Chatbot System 🤖
+# Intelligent NLP-Based Chatbot System 
 
-## 📌 Project Overview
+## Project Overview
 The **Intelligent NLP-Based Chatbot System** is a Python-based conversational application that interacts with users using **Natural Language Processing (NLP)** and **Machine Learning** techniques.  
 The chatbot understands user messages, classifies them into predefined intents, and responds with appropriate answers.
 
@@ -8,7 +8,7 @@ This project is designed as a **beginner-to-intermediate NLP project**, suitable
 
 ---
 
-## 🎯 Objectives
+## Objectives
 - To build an interactive chatbot using Python  
 - To understand and apply NLP techniques  
 - To classify user intent using Machine Learning  
